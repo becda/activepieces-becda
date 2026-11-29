@@ -1,0 +1,3 @@
+/** The Becda mark (logo.svg) as a data URL, so the piece shows its logo without a CDN. */
+export const LOGO_URL =
+  'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHJlY3QgZmlsbD0iIzBFMTExNiIgeD0iMSIgeT0iMSIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IGZpbGw9IiMwRTExMTYiIHg9IjEiIHk9IjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cGF0aCBmaWxsPSIjMDU5NjY5IiBkPSJNOSAxSDEyQTMgMyAwIDAgMSAxMiA3SDlaIi8+PHBhdGggZmlsbD0iI0Q5NzcwNiIgZD0iTTEwIDlIMTNBMyAzIDAgMCAxIDEzIDE1SDEwWiIvPjwvc3ZnPg==';
